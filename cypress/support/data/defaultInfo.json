@@ -1,0 +1,59 @@
+{
+  "cadastro": {
+    "usuarioValido": {
+      "email": "test@example.com",
+      "nome": "Jonas Teste",
+      "senha": "Senha123!"
+    },
+    "usuarioEmailInvalido": {
+      "email": "email-invalido",
+      "nome": "Jonas Teste",
+      "senha": "Senha123!",
+      "confirmacaoSenha": "Senha123!"
+    },
+    "usuarioSemNome": {
+      "email": "sem.nome@example.com",
+      "nome": "",
+      "senha": "Senha123!",
+      "confirmacaoSenha": "Senha123!"
+    },
+    "usuarioSenhasDiferentes": {
+      "email": "senhas.diferentes@example.com",
+      "nome": "Jonas Teste",
+      "senha": "Senha123!",
+      "confirmacaoSenha": "Senha999!"
+    },
+    "usuarioCamposVazios": {
+      "email": "",
+      "nome": "",
+      "senha": "",
+      "confirmacaoSenha": ""
+    }
+  },
+  "login": {
+    "usuarioValido": {
+      "email": "test@example.com",
+      "senha": "Senha123!"
+    },
+    "usuarioSenhaInvalida": {
+      "email": "test@example.com",
+      "senha": "SenhaErrada123!"
+    },
+    "usuarioEmailNaoCadastrado": {
+      "email": "nao.cadastrado@example.com",
+      "senha": "Senha123!"
+    },
+    "usuarioEmailInvalido": {
+      "email": "email-invalido",
+      "senha": "Senha123!"
+    },
+    "usuarioCamposVazios": {
+      "email": "",
+      "senha": ""
+    },
+    "usuarioSemSenha": {
+      "email": "sem.senha@example.com",
+      "senha": ""
+    }
+  }
+}

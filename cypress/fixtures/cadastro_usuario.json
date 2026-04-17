@@ -1,0 +1,7 @@
+{
+  "usuario_valido": {
+    "email": "test@example.com",
+    "nome": "Jonas Teste",
+    "senha": "Senha123!"
+  }
+}
